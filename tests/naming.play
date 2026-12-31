@@ -1,0 +1,34 @@
+# The file renamed from the tree and with F2, and names that are not allowed
+size 1280 800
+open tests/robot.step
+called robot
+# the name on top of the tree
+click 100 88
+type walker
+key enter
+called walker
+save build/plays/walker.cadz
+key esc
+key f2
+type runner
+key enter
+called runner
+says The file is runner.cadz now
+open build/plays/runner.cadz
+called runner
+key f2
+click 80 88
+type X
+key enter
+key f2
+type a/b
+key enter
+says A name can't have
+key f2
+type nothing
+key esc
+called runnXer
+key f2
+type walker
+key enter
+called walker

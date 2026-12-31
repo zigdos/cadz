@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Licenses - CADZ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="index.html">Start</a> <a href="parts.html">Parts</a> <a href="sketches.html">Sketches</a> <a href="assemblies.html">Assemblies</a> <a href="files.html">Files</a> <a href="keys.html">Mouse and keys</a> <a href="licenses.html" class="here">Licenses</a></nav>
+<h1>Licenses</h1>
+<p>CADZ is free software under the BSD 2-Clause license: <a href="../LICENSE.txt">LICENSE.txt</a>.</p>
+<h2>Open CASCADE Technology</h2>
+<p>CADZ makes use of Open CASCADE Technology 8.0.2 for its geometry, under the <a href="3rdparty/OCCT-LGPL-2.1.txt">GNU LGPL 2.1</a> with the <a href="3rdparty/OCCT-LGPL-exception.txt">Open CASCADE exception</a>. Copyright © Matra Datavision, OPEN CASCADE SAS. Some <a href="3rdparty/OCCT-parts.txt">parts of it</a> are by others.</p>
+<p>One line of it is changed, in <code>Extrema_GGExtPC.hxx</code>, against a crash in some chamfers. The changed source is beside the CADZ downloads, in <code>occt-8.0.2-source.tar.gz</code>; the original is at <a href="https://github.com/Open-Cascade-SAS/OCCT">github.com/Open-Cascade-SAS/OCCT</a>. To use another version of it, build CADZ from source: <code>occt.sh</code> compiles the library, <code>zig build</code> links it.</p>
+<h2>Fonts</h2>
+<p>Liberation Sans and Liberation Mono, under the <a href="3rdparty/fonts-OFL-1.1.txt">SIL Open Font License 1.1</a>.</p>
+<h2>JPEG pictures</h2>
+<p>zjpeg, under the <a href="3rdparty/zjpeg-MIT.txt">MIT license</a>.</p>
+<h2>In the browser version</h2>
+<p>The C library is <a href="3rdparty/wasi-libc-MIT.txt">wasi-libc</a>, with parts of <a href="3rdparty/musl-COPYRIGHT.txt">musl</a>, both under the MIT license.</p>
+</body>
+</html>

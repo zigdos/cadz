@@ -1,0 +1,40 @@
+# Each tool opened by its key has its first number ready to type
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+mode extrude
+field 10
+type 20
+key enter
+volume 24000
+at 20 15 20
+key e
+field 10
+key esc
+key esc
+at 20 15 20
+run push
+field 1
+key esc
+key esc
+at 20 15 20
+key h
+mode hole
+hover 20 15 20
+key esc
+key esc
+at 20 15 20
+key s
+mode sketch
+key b
+field 3
+key esc
+key c
+at 20 15 20
+type .5
+field .5
+key esc
+key esc

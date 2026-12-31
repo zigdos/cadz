@@ -1,0 +1,37 @@
+# A sliding joint with limits, taken apart
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+type 20
+key enter
+run whole
+row 0
+press Own copy
+items 2
+parts 2
+key ctrl+z
+items 1
+run whole
+row 0
+press Linked copy
+parts 1
+key k
+at 66 10 20
+at 20 15 20
+press Slider
+put Distance = 5
+press Limits
+key enter
+joints 1
+bend 5
+put Distance = 8
+bend 8
+put Distance = 1000
+press Take apart
+joints 0
+key ctrl+z
+joints 1
+total 48000

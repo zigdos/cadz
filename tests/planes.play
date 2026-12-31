@@ -1,0 +1,41 @@
+# A block split by a plane, half of it deleted, a boss on the cut
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+mode extrude
+type 20
+key enter
+volume 24000
+run plane_offset
+press XY
+type 10
+key enter
+sound
+features 3
+run split
+hover 20 -2 10
+at 20 -2 10
+key enter
+sound
+volume 24000
+at 40 15 15
+run remove
+key enter
+sound
+volume 12000
+key esc
+at 20 -2 10
+key s
+mode sketch
+key c
+at 20 15 10
+type 10
+key enter
+key e
+type 5
+key enter
+sound
+volume 12392.699

@@ -1,0 +1,36 @@
+# A square bar swept along the same bends, its end chamfered, made hollow from the ends and from a side
+size 1280 800
+open tests/bends.cadz
+at 25 0 0
+run sweep
+at 0 60 0
+key enter
+sound
+features 5
+run shell
+at -100 -100 0
+at 200 -150 0
+put Wall = 4
+press Grow outward
+key enter
+sound
+volume 154829.9
+key ctrl+z
+run shell
+at 0 50 5
+put Wall = 1
+key enter
+sound
+volume 24211.37
+key ctrl+z
+run chamfer
+at -100 -100 5
+put Width = 0.5
+key enter
+run shell
+at -100 -100 0
+at 200 -150 0
+put Wall = 1
+key enter
+sound
+volume 24886.45

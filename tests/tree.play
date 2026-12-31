@@ -1,0 +1,20 @@
+# Parts dragged into and out of groups
+size 1280 800
+open tests/robot.step
+mode assembly
+groups 4
+rows 3
+move 120 153
+drag left 0 -26
+groups 4
+rows 5
+move 150 145
+drag left 0 -115
+rows 5
+key ctrl+z
+key ctrl+z
+rows 5
+move 120 197
+drag left 0 -26
+groups 5
+sound

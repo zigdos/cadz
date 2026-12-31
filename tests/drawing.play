@@ -1,0 +1,33 @@
+# Faces, views and sketches exported as DXF and SVG, and measuring
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+mode extrude
+type 20
+key enter
+volume 24000
+at 20 15 20
+key h
+at 10 10 20
+key enter
+at 30 20 20
+export build/plays/face.dxf
+export build/plays/face.svg
+key esc
+export build/plays/view.svg
+export build/plays/view.dxf
+key i
+mode measure
+at 40 0 10
+at 0 0 10
+at 20 0 10
+at 40 15 10
+key esc
+mode model
+chip 0
+export build/plays/sketch.dxf
+key esc
+key ctrl+n

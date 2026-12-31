@@ -1,0 +1,17 @@
+# A file of the first CADZ format still opens
+size 1280 800
+open tests/old.cadz
+mode model
+features 2
+volume 12000
+sound
+key ctrl+z
+features 2
+chip2 1
+mode extrude
+type 20
+key enter
+volume 24000
+save build/plays/old.cadz
+open build/plays/old.cadz
+volume 24000

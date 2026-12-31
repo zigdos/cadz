@@ -1,0 +1,55 @@
+# A plate with rows of holes and round corners, its steps changed, turned off, deleted
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 60 40 0
+key e
+type 5
+key enter
+volume 12000
+at 30 20 5
+press Hole  (H)
+at 8 8 5
+put Diameter = 4
+key enter
+volume 11937.168
+chip 2
+run row
+says A step
+put Count = 3
+put Spacing = 20
+put Rows = 2
+put Row spacing = 24
+key enter
+sound
+volume 11623.009
+at 0 0 2.5
+at 60 0 2.5 add
+at 60 40 2.5 add
+chosen 3
+press Fillet
+put Radius = 5
+key enter
+sound
+volume 11542.533
+chip2 2
+says Edit hole
+put Diameter = 6
+key enter
+sound
+volume 11071.295
+key ctrl+z
+volume 11542.533
+chip 4
+press Turn off
+volume 11623.009
+chip 4
+press Turn on
+volume 11542.533
+chip 3
+press Delete
+sound
+volume 11856.692
+key ctrl+z
+volume 11542.533

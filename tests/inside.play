@@ -1,0 +1,75 @@
+# The tree: fold, hide, open sketches and planes, turn bodies into parts
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+type 20
+key enter
+volume 24000
+rows 2
+row 1
+feature Sketch 1
+key esc
+fold 0
+rows 1
+fold 0
+rows 2
+eye 1
+eye 1
+row2 1
+mode sketch
+key esc
+key esc
+mode model
+run plane_offset
+press XY
+type 10
+key enter
+run split
+at 20 -2 10
+key enter
+volume 24000
+rows 6
+key home
+row 2
+row 3 add
+key esc
+move 700 200
+row 3
+key m
+mode tool
+key esc
+key esc
+run spread
+mode assembly
+items 2
+groups 1
+chosen 2
+# beside the parts
+click 640 470
+fold 1
+rows 6
+row2 5
+mode model
+rows 9
+row 2
+feature Sketch 1
+volume 12000
+key esc
+key esc
+mode assembly
+key ctrl+z
+items 1
+groups 0
+mode model
+volume 24000
+rows 6
+save build/plays/inside.cadz
+open build/plays/inside.cadz
+rows 6
+press About
+key esc
+size 2560 1600 2
+press About

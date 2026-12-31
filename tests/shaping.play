@@ -1,0 +1,45 @@
+# Trim, corners, arcs and mirroring in a sketch
+size 1280 800
+press Top (XY)
+key l
+at -30 0 0
+at 30 0 0
+key esc
+key c
+at 0 0 0
+at 15 0 0
+key t
+at 5 0 0
+hover 0 15 0
+at 0 15 0
+shapes 3
+key ctrl+z
+key ctrl+z
+shapes 2
+key ctrl+z
+shapes 1
+key ctrl+z
+shapes 0
+key r
+at 10 10 0
+at 40 30 0
+key p
+at 25 10 0
+type 5
+key enter
+shapes 2
+key esc
+key a
+at -40 10 0
+at -10 10 0
+at -25 20 0
+shapes 3
+key esc
+at -25 20 0
+key m
+press Across Y axis
+shapes 4
+key esc
+key esc
+mode model
+sound

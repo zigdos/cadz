@@ -1,0 +1,19 @@
+# The eye hides the only part, and shows it again
+size 1280 800
+open tests/bracket.step
+shown
+at 16 8 14
+chosen 1
+eye 0
+blank
+chosen 0
+key e
+key esc
+key s
+key esc
+eye 0
+shown
+key ctrl+z
+blank
+key ctrl+z
+shown

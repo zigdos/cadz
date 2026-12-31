@@ -1,0 +1,23 @@
+# Groups of a STEP assembly: copy, delete, undo, export, add
+size 1280 800
+open tests/robot.step
+mode assembly
+groups 4
+rows 3
+row 1
+chosen 3
+key ctrl+d
+groups 6
+items 10
+key delete
+items 7
+groups 4
+key ctrl+z
+key ctrl+z
+items 7
+export build/plays/gr.step
+open build/plays/gr.step
+groups 4
+add tests/robot.step
+groups 9
+items 14

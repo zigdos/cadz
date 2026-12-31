@@ -1,0 +1,28 @@
+# A part open among others, a linked copy, and an assembly through STEP
+size 1280 800
+open tests/bracket.step
+add tests/bracket.step
+add tests/robot.step
+mode assembly
+items 9
+rows 3
+row 1
+chosen 1
+key ctrl+d
+items 10
+row2 1
+mode model
+key e
+mode extrude
+key esc
+mode model
+key esc
+mode assembly
+key esc
+chosen 0
+key ctrl+z
+items 9
+save build/plays/around.cadz
+export build/plays/around.step
+open build/plays/around.step
+items 9

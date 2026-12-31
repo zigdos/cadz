@@ -1,0 +1,28 @@
+# Arcs that continue lines smoothly, with and without "Snap to tangent"
+size 1280 800
+press Top (XY)
+key l
+at -50 60 0
+at -50 10 0
+key esc
+key a
+at -50 10 0
+at 0 -40 0
+hover -34 -23 0
+at -34 -23 0
+key l
+at 0 -40 0
+at 50 -41 0
+key esc
+key a
+at 50 -40 0
+at 90 0 0
+at 80 -27 0
+shapes 4
+ties 8
+press Snap to tangent
+at 50 -40 0
+at 90 0 0
+at 80 -27 0
+ties 10
+press Snap to tangent

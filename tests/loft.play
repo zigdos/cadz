@@ -1,0 +1,26 @@
+# A loft from a square to a circle
+size 1280 800
+press Top (XY)
+key r
+at -20 -20 0
+at 20 20 0
+key esc
+key esc
+run plane_offset
+press XY
+type 40
+key enter
+key s
+mode sketch
+key c
+at 0 0 40
+at 10 0 40
+key esc
+key esc
+key home
+key f
+run loft
+at -18 -18 0
+at 0 0 40
+key enter
+sound

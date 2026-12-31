@@ -1,0 +1,51 @@
+# A round rod and a ring swept along lines and arcs that do not quite meet smoothly, then the rod made hollow
+size 1280 800
+open tests/bends.cadz
+at 0 0 3
+run sweep
+at 0 60 0
+key enter
+sound
+volume 108574.08
+run shell
+at 0 50 7.0710678
+says This curved side can't be left open. Choose a flat face, such as an end
+at 0 50 7.0710678
+at -100 -100 0
+at 200 -150 0
+put Wall = 2
+key enter
+sound
+volume 52732.85
+key ctrl+z
+run shell
+at -100 -100 0
+at 200 -150 0
+put Wall = 4
+press Grow outward
+key enter
+sound
+volume 157581.25
+key ctrl+z
+run shell
+at -100 -100 0
+put Wall = 2
+press Grow outward
+key enter
+sound
+volume 70621.71
+chip2 5
+at 200 -150 0
+key enter
+sound
+volume 70104.70
+key ctrl+z
+key ctrl+z
+key ctrl+z
+features 4
+at -25 0 6
+run sweep
+at 0 60 0
+key enter
+sound
+volume 54287.04

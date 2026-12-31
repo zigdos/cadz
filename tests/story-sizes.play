@@ -1,0 +1,53 @@
+# Named sizes renamed, deleted, and wrong ones refused
+size 1280 800
+key p
+type wall
+key tab
+type 3
+press Add a size
+type box
+key tab
+type wall*10
+key enter
+mode model
+press Top (XY)
+key r
+at 0 0 0
+hover 30 20 0
+key tab
+type box
+key tab
+type box/2
+key enter
+key e
+type wall
+key enter
+volume 1350
+key p
+press wall
+key ctrl+a
+type side
+key enter
+mode model
+sound
+volume 1350
+chip2 1
+field side
+key esc
+key p
+trash side
+key enter
+key esc
+key p
+put box = 10*
+key enter
+mode sizes
+key esc
+key p
+press side
+key ctrl+a
+type 2x
+key enter
+mode sizes
+key esc
+volume 1350

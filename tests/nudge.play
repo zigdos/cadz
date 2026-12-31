@@ -1,0 +1,52 @@
+# A body turned, moved and copied with keys and with the handles
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+type 20
+key enter
+run plane_offset
+press XY
+type 10
+key enter
+run split
+at 20 -2 10
+key enter
+bodies 2
+row 2
+says Turn Z
+key ctrl+1
+key right
+mode tool
+key shift+right
+key up
+key enter
+volume 24000
+corner 51 30 20
+key esc
+row 3
+put X = 5
+mode tool
+key enter
+key esc
+row 3
+key [
+mode tool
+key ]
+key shift+]
+key enter
+volume 24000
+row 3
+zoom 20 15 29 40
+arrows aside
+move 705 652
+drag left 80 0
+mode tool
+says Leave a copy
+key tab
+field 2
+key enter
+key enter
+volume 24000

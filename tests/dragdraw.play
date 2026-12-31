@@ -1,0 +1,33 @@
+# Shapes drawn by dragging as well as by clicking
+size 1280 800
+press Top (XY)
+key r
+hover 0 0 0
+drag left 100 -60
+shapes 1
+hover 0 0 0
+move 900 600
+shapes 1
+key l
+hover 0 0 0
+drag left -100 -60
+move 300 300
+click 320 320
+shapes 2
+click 380 320
+shapes 3
+key esc
+key c
+hover 0 0 0
+drag left 0 100
+shapes 4
+key a
+hover 0 0 0
+drag left 150 100
+shapes 4
+click 700 600
+shapes 5
+key r
+click 400 200
+click 450 240
+shapes 6

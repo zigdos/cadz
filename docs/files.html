@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Files - CADZ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="index.html">Start</a> <a href="parts.html">Parts</a> <a href="sketches.html">Sketches</a> <a href="assemblies.html">Assemblies</a> <a href="files.html" class="here">Files</a> <a href="keys.html">Mouse and keys</a> <a href="licenses.html">Licenses</a></nav>
+<h1>Files</h1>
+<table>
+<tr><td><code>.cadz</code></td><td>CADZ's own. Every step stays editable</td></tr>
+<tr><td>STEP</td><td>in and out, for other CAD programs. An assembly keeps its groups, names, places, and colors, but not the steps</td></tr>
+<tr><td>STL</td><td>in and out, for 3D printing. Choose the detail; High is right for most</td></tr>
+<tr><td>GLB, OBJ, X</td><td>in and out, for games and 3D programs, with colors. Each placed part is one mesh. OBJ and X keep flat areas as polygons instead of triangles. OBJ and X files don't say their unit, so you choose it; GLB is always in meters</td></tr>
+<tr><td>glTF, 3DS</td><td>in</td></tr>
+<tr><td>DXF, SVG</td><td>out, 1:1 in mm: the chosen sketch, the outline of the chosen face, or the view. DXF also into a sketch</td></tr>
+</table>
+<h2>An assembly</h2>
+<p>Export all of it, only the chosen parts, or each part in its own file.</p>
+<h2>After a crash</h2>
+<p>CADZ keeps a copy of unsaved work and offers it at the next start.</p>
+<h2>A mesh to work on</h2>
+<p>When you open or add a mesh, choose its unit: CADZ shows the size it will have. A closed mesh becomes a solid with flat faces, up to 60,000 of them. Drill, sketch, and cut it, and save it as STEP or .cadz.</p>
+<p>A mesh has only flat faces, so a hole in it is a ring of strips. <b>Make round shapes round</b> turns such rings, of 15 strips or more, back into true cylinders and cones, whose size you can change. Turn it off to keep the mesh as it is. Doughnut-like corners, balls, and free shapes may stay flat strips.</p>
+<p>A mesh with holes in it, or with more than two triangles at an edge, stays loose triangles, and CADZ says why. Each object in the file is judged on its own, so a car can have solid wheels and a loose body. Walls hidden inside a closed mesh are dropped, since a solid has only an outside. You can place loose triangles and work beside them, but not cut them or save them as STEP.</p>
+<h2>In a browser</h2>
+<p>Your files never leave your computer: the page works on them by itself. <b>Open</b> takes one from your computer, or drop it on the page. <b>Save</b> keeps the project in this browser and can download it too; <b>Export</b> goes to your downloads. Clearing the browser's data for the page removes what is kept there, so download what matters. Use one tab at a time. <kbd>Ctrl+N</kbd> belongs to the browser: use <b>File &gt; New</b>. It needs Chrome or Edge 95, Firefox 113, Safari 16.4, or newer. Large models take longer than in the program for your system.</p>
+<h2>SolidWorks</h2>
+<p>Its files can't be read. Save them as STEP there.</p>
+<h2>Without a window</h2>
+<p><code>cadz --info part.step</code><br><code>cadz --convert part.step part.stl</code><br><code>cadz --convert model.x part.step cm round</code> (or <code>.step</code>, <code>.dxf</code>, <code>.svg</code>)</p>
+</body>
+</html>

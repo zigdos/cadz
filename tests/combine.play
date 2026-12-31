@@ -1,0 +1,47 @@
+# A block split in two is joined again, then split across both planes
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+type 20
+key enter
+run plane_offset
+press XY
+type 10
+key enter
+run split
+at 20 -2 10
+key enter
+volume 24000
+at 20 0 15
+at 20 0 5 add
+run combine
+mode tool
+key enter
+mode model
+sound
+volume 24000
+key ctrl+z
+at 20 0 15
+at 20 0 5 add
+run combine
+at 20 0 15
+at 20 0 5
+key enter
+sound
+volume 24000
+key ctrl+z
+run plane_offset
+press YZ
+type 15
+key enter
+run split
+chip 2
+chip 4
+key enter
+sound
+volume 24000
+features 6
+rows 9

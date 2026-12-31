@@ -1,0 +1,22 @@
+# Scroll bars of the tree and of the file window
+size 1280 400
+open tests/robot.step
+fold 1
+fold 0
+fold 4
+fold 1
+scrolled 0
+move 267 130
+drag left 0 200
+scrolled 1
+chosen 0
+move 267 280
+drag left 0 -250
+scrolled 0
+chosen 0
+size 1280 300
+key ctrl+i
+scrolled 0
+move 937 120
+drag left 0 60
+scrolled 1

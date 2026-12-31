@@ -1,0 +1,28 @@
+# A copy snapped face to face, and overlaps
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+mode extrude
+type 20
+key enter
+volume 24000
+at 20 15 20
+key h
+at 10 10 20
+key enter
+run link
+items 2
+parts 1
+total 47812.233
+run snap
+at 86 15 20
+hover 20 15 20
+at 20 15 20
+key enter
+mode assembly
+run overlap
+mode clash
+key esc

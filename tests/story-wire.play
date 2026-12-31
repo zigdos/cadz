@@ -1,0 +1,34 @@
+# Wireframe, section view, choosing with a box
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+type 20
+key enter
+key w
+at 20 15 20
+chosen 1
+key esc
+run section
+put Offset = 5
+press Show the other side
+key esc
+key b
+move 300 100
+drag left 700 600
+chosen 6
+key esc
+key w
+at 35 25 20
+chosen 1
+key esc
+press Settings
+says Other parts
+press Wireframe
+press Defaults
+key esc
+# the button for choosing with a box, on and off
+click 1012 729
+click 1012 729

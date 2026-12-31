@@ -1,0 +1,25 @@
+# A corner and a side of a rectangle dragged: it stays a rectangle
+size 1280 800
+press Top (XY)
+key l
+at 0 0 0
+at 40 0 0
+at 40 20 0
+at 0 20 0
+at 0 0 0
+key esc
+hover 40 20 0
+drag left 50 -50
+shapes 4
+free 2
+hover 50 15 0
+drag left 50 0
+free 2
+key esc
+key esc
+mode model
+sound
+key e
+type 10
+key enter
+volume 18000

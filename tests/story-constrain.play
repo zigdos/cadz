@@ -1,0 +1,21 @@
+# Sketch rules from the menu
+size 1280 800
+press Top (XY)
+key l
+at 0 0 0
+at 41 3 0
+at 38 22 0
+key esc
+key v
+at 20 1.5 0
+press Constrain
+says Equal
+press Horizontal
+ties 3
+key ctrl+z
+ties 2
+key ctrl+y
+shapes 2
+press Finish
+mode model
+sound

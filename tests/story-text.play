@@ -1,0 +1,51 @@
+# Text cut in and raised, fonts, turning, text on a plane
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 60 40 0
+key e
+type 5
+key enter
+mark
+at 30 20 5
+run text
+at 30 20 5
+type CADZ
+key enter
+sound
+gained -200 -5
+chip2 2
+press Raised
+key enter
+sound
+gained 5 200
+chip2 2
+press Font
+press Fixed width
+press Done
+put Turn = 45
+put Height = 10
+put Depth = 2
+key enter
+sound
+gained 50 400
+run plane_offset
+press XY
+type 12
+key enter
+key esc
+run text
+at 30 20 12
+type HI
+key enter
+sound
+features 5
+chip2 4
+put Text = Q&8
+key enter
+sound
+save build/plays/text.cadz
+open build/plays/text.cadz
+sound
+features 5

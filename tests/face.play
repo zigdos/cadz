@@ -1,0 +1,40 @@
+# A cut from a face up to another face still fits when the block gets thicker
+size 1280 800
+press Top (XY)
+mode sketch
+move 500 500
+click 500 500
+move 700 380
+type 40
+key tab
+type 30
+key enter
+key e
+mode extrude
+type 10
+key enter
+volume 12000
+at -8 -3 10
+key s
+mode sketch
+key c
+at -8 -3 10
+type 6
+key enter
+key e
+mode extrude
+press To face
+move 640 500
+drag right 0 -260
+hover -20 -10 0
+at -20 -10 0
+key enter
+sound
+features 4
+volume 11717.257
+chip2 1
+mode extrude
+type 20
+key enter
+sound
+volume 23434.513

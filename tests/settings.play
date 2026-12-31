@@ -1,0 +1,14 @@
+# The settings and About windows, and the grid key
+size 1280 800
+open tests/bracket.step
+press Settings
+says Backdrop
+says Interface size
+key esc
+silent Backdrop
+key g
+key g
+press About
+says Version
+key esc
+mode model

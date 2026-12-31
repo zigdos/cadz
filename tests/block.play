@@ -1,0 +1,25 @@
+# The shortest whole job: a rectangle, an extrusion, undo, save, open
+size 1280 800
+press Top (XY)
+mode sketch
+move 500 500
+click 500 500
+move 700 380
+type 40
+key tab
+type 30
+key enter
+key e
+mode extrude
+type 10
+key enter
+sound
+volume 12000
+features 2
+key ctrl+z
+features 1
+key ctrl+shift+z
+volume 12000
+save build/plays/block.cadz
+open build/plays/block.cadz
+volume 12000

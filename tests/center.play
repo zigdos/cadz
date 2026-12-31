@@ -1,0 +1,31 @@
+# Turning keeps the center of coordinates in its place, wherever each turn begins
+size 1280 800
+open tests/bracket.step
+spot 0 0 0
+at 16 8 14
+drag right 200 90
+stays
+move 1000 650
+drag left -260 140
+stays
+move 560 330
+turn 90 -60
+move 700 480
+turn -40 80
+stays
+pan 60 30
+spot 0 0 0
+move 640 420
+drag right 150 -200
+stays
+key esc
+press Z
+zoom 0 -18 6 60
+hover 3 -18 6
+spot 3 -18 6
+drag right 30 40
+move 300 200
+drag right -40 30
+move 900 600
+turn 20 20
+stays

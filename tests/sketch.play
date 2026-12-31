@@ -1,0 +1,53 @@
+# Lines closed into a shape, sizes, a slot, a circle, equal lengths, helper lines
+size 1280 800
+press Top (XY)
+mode sketch
+key l
+at 0 0 0
+at 40 0 0
+at 40 20 0
+at 0 20 0
+at 0 0 0
+shapes 4
+ties 9
+key d
+at 20 0 0
+at 20 -8 0
+type 50
+key enter
+at 50 10 0
+at 62 10 0
+type 30
+key enter
+free 0
+key esc
+key b
+type 6
+at 50 30 0
+shapes 5
+key esc
+key c
+at 20 15 0
+type 10
+key enter
+key esc
+free 2
+key d
+at 25 15 0
+at 34 22 0
+key enter
+free 2
+key esc
+sketch equal
+key esc
+key x
+key l
+at 0 10 0
+at 10 15 0
+key esc
+key esc
+key esc
+mode model
+sound
+key ctrl+z
+features 0

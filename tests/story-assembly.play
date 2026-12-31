@@ -1,0 +1,49 @@
+# Copies, steel, hiding, groups, overlaps and deleting
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+type 20
+key enter
+run whole
+row 0
+press Linked copy
+press Material
+press Steel
+press Done
+row 0
+press Make independent
+parts 2
+row 2
+press Hide
+total 24000
+row 2
+press Show
+total 48000
+row 0
+row 2 add
+press Group
+groups 1
+press Ungroup
+groups 0
+run overlap
+says No parts overlap.
+press Done
+row 2
+put X = 20
+run overlap
+says 1 pair shares
+says 12000
+press Done
+key ctrl+z
+row 0
+press Delete
+items 1
+key ctrl+z
+items 2
+row 0
+put Z = 5
+put Turn Z = 90
+corner 86 35 25

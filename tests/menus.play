@@ -1,0 +1,20 @@
+# Every menu at the top
+size 1280 800
+open tests/bracket.step
+press File
+says Save as
+says Export
+press Sketch
+says Plane at an angle
+press Create
+says Sweep along a path
+press Modify
+says Split a body
+press Pattern
+says Repeat in a circle
+press Assemble
+says Create a joint
+press Inspect
+says Find overlaps
+key esc
+silent Find overlaps

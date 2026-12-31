@@ -1,0 +1,21 @@
+# "New" asks before it drops unsaved work
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+type 20
+key enter
+press File
+press Save as
+key esc
+press File
+press New
+says Don't save
+key esc
+features 2
+press File
+press New
+press Don't save
+features 0

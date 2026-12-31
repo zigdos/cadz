@@ -1,0 +1,55 @@
+# Lines, sketch on a face, offset, and a cut
+size 1280 800
+press Top (XY)
+key l
+at 0 0 0
+at 40 0 0
+at 40 20 0
+at 0 0 0
+key a
+key e
+mode extrude
+type 5
+key enter
+sound
+volume 2000
+chip2 0
+mode sketch
+key s
+key v
+at 20 0 0
+key esc
+mode sketch
+key c
+at 30 5 0
+type 6
+key enter
+key esc
+key esc
+mode model
+sound
+key ctrl+z
+at 30 5 5
+key s
+mode sketch
+key l
+key r
+key c
+key esc
+key esc
+mode model
+at 30 5 5
+key s
+key o
+at 20 5 5
+at 32 5 5
+move 760 300
+type 4
+key enter
+key e
+mode extrude
+type -2
+key enter
+sound
+features 4
+volume 1878.8672

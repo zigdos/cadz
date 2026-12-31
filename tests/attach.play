@@ -1,0 +1,11 @@
+# Points of a gear stick to other shapes only while "Attach to points" is on
+size 1280 800
+press Top (XY)
+sketch gear
+at 0 0 0
+ties 1
+press Attach to points
+at 60 0 0
+ties 1
+at 0 0 0
+ties 1

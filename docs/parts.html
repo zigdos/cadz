@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parts - CADZ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="index.html">Start</a> <a href="parts.html" class="here">Parts</a> <a href="sketches.html">Sketches</a> <a href="assemblies.html">Assemblies</a> <a href="files.html">Files</a> <a href="keys.html">Mouse and keys</a> <a href="licenses.html">Licenses</a></nav>
+<h1>Parts</h1>
+<p>Choose faces, edges, or bodies first, then the tool; or the tool first, then click what its panel asks for. Right-click shows what fits the thing under the pointer.</p>
+<h2>Create</h2>
+<table>
+<tr><td>Extrude <kbd>E</kbd></td><td>Sketch areas or a flat face. A negative distance cuts. <b>To face</b> stops at a face, <b>All</b> cuts through everything. <b>Join</b> adds to the body, <b>Cut</b> takes away, <b>Common</b> keeps what both share, <b>New</b> makes a separate body.</td></tr>
+<tr><td>Revolve</td><td>Turns a sketch around a line, an edge, or a main axis.</td></tr>
+<tr><td>Hole <kbd>H</kbd></td><td>Click as many places as you like. M2 to M6 set a clearance hole; also counterbore and sink. Drag a hole to move it, or type its place.</td></tr>
+<tr><td>Sweep, Loft</td><td>A shape along a path of lines, arcs, and curves, such as a wire; one shape into another. A bend must be wider than the wire is thick.</td></tr>
+<tr><td>Text</td><td>Cut in or raised, on a flat face or a plane. <b>Font</b> lists the TrueType fonts of your computer. The file keeps the letters, so it opens the same where the font is missing.</td></tr>
+<tr><td>Bodies from a file</td><td>Puts a file's bodies into this part. To keep it a part of its own, use <b>File &gt; Add a file as a new part</b>.</td></tr>
+</table>
+<h2>Modify</h2>
+<table>
+<tr><td>Fillet, Chamfer</td><td>Edges, or all edges of a face.</td></tr>
+<tr><td>Push or pull</td><td>Moves faces, several at once: a thicker wall, a wider hole.</td></tr>
+<tr><td>Shell</td><td>Makes it hollow. The faces you choose are left open.</td></tr>
+<tr><td>Tilt</td><td>Slants faces by an angle. The size stays the same where they meet the face under <b>Tilt from</b>; CADZ picks one, and you can click another.</td></tr>
+<tr><td>Thread</td><td>A real thread on a round shaft or in a hole, the whole length or a part of it, also left-handed. For 3D printing, make one of the two parts looser by 0.3 to 0.4 mm.</td></tr>
+<tr><td>Move or turn a body <kbd>M</kbd></td><td>Choose a body in the list and drag its arrows or rings, type the numbers, or press the arrow keys. Zoomed in close, the arrows wait on the part of the body you see. Clicking another body finishes this move and chooses that body; with <kbd>Ctrl</kbd> it chooses both.</td></tr>
+<tr><td>Split</td><td>Cuts bodies along a face, a main plane, or your own plane.</td></tr>
+<tr><td>Combine</td><td>Joins bodies, cuts the first with the others, or keeps what they share.</td></tr>
+<tr><td>Material</td><td>Sets the color and gives the mass.</td></tr>
+<tr><td>Named sizes <kbd>P</kbd></td><td>Write <code>wall</code> = <code>3</code> once, then type <code>wall*2 + 1</code> in any field. Change it there and every part follows.</td></tr>
+</table>
+<h2>Pattern</h2>
+<p>Mirror, rows, or a circle: of whole bodies, or of one step, such as a hole. Copies of a body stay separate; turn on <b>Join where they touch</b> to make one body of them. If that takes longer than half a minute, CADZ stops and says so.</p>
+<h2>Planes and construction lines</h2>
+<p>To cut or sketch where there is no face, make a plane: <b>Sketch &gt; Plane at a distance</b>, at an angle, or midway. A plane can have both an offset and a tilt. With <b>Offset</b> it moves first and then tilts, and the axis moves with it; with <b>Angle</b> it tilts first and then moves along its new direction. Planes and the construction lines of sketches are under <b>Construction</b> in the parts list. The eye hides a plane. When a tool asks for a plane or an axis, you can click it there.</p>
+<h2>Inspect</h2>
+<p>Measure <kbd>I</kbd>: click one face or edge for its size, two for the distance and angle between them. With a material it also shows the mass.</p>
+<p>Section view cuts only the picture, not the part: drag its arrow, or click a flat face to cut along it. Wireframe <kbd>W</kbd> is also lighter for large assemblies.</p>
+<p>Thin lines are where two faces meet smoothly, such as at the edge of a rounding. You can click them too: a circle around a rounded hole works as an axis, for joints, and for measuring. Curves are exact; zoom in and the picture gets finer.</p>
+</body>
+</html>

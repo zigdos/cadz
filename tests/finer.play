@@ -1,0 +1,10 @@
+# Curves are drawn finer when seen close, and only then
+size 1280 800
+open tests/bracket.step
+add tests/bracket.step
+finer 0
+move 640 420
+wheel 16
+finer 1
+key f
+finer 0

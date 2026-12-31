@@ -1,0 +1,32 @@
+# A face hit in each view: front, back, left, right, top, bottom, home
+size 1280 800
+open tests/bracket.step
+key ctrl+1
+at 0 4 14
+chosen 1
+key esc
+key ctrl+2
+at 0 12 14
+chosen 1
+key esc
+key ctrl+3
+at -16 8 14
+chosen 1
+key esc
+key ctrl+4
+at 16 8 14
+chosen 1
+key esc
+key ctrl+5
+at 0 -18 6
+chosen 1
+key esc
+key ctrl+6
+at 0 -18 0
+chosen 1
+key esc
+drag right 90 40
+wheel 5
+key home
+at 0 -18 6
+chosen 1

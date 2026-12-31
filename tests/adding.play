@@ -1,0 +1,19 @@
+# A STEP file added as a new part, from the key and from the menu
+size 1280 800
+open tests/bracket.step
+rows 1
+key ctrl+i
+says Add a file as a new part
+key esc
+press Assemble
+press Add a file as a new part
+says Add a file as a new part
+key esc
+add tests/bracket.step
+items 2
+parts 2
+chosen 1
+mode assembly
+press Open the part
+mode model
+features 1

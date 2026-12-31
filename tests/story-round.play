@@ -1,0 +1,25 @@
+# Holes of a triangle file become round again, or stay as they are
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 60 40 0
+key e
+type 12
+key enter
+at 20 20 12
+press Hole  (H)
+at 20 20 12
+key enter
+export build/plays/round.x
+start build/plays/round.x
+says What is its unit?
+says Make round shapes round
+press Open
+features 1
+sound
+start build/plays/round.x
+press Make round shapes round
+press Open
+features 1
+sound

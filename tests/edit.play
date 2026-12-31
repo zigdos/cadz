@@ -1,0 +1,40 @@
+# Earlier steps changed later, undo, a linked copy, snapping
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+mode extrude
+type 20
+key enter
+volume 24000
+at 40 0 10
+run fillet
+type 5
+key enter
+chip2 2
+mode tool
+type 8
+key enter
+sound
+volume 23725.310
+chip2 1
+mode extrude
+type 10
+key enter
+sound
+volume 11862.655
+key ctrl+z
+key ctrl+z
+volume 23892.699
+run link
+items 2
+hover 66 15 10
+export build/plays/both.step
+corner 86 30 20
+key esc
+run snap
+at 66 28 20
+at 20 28 20
+key enter

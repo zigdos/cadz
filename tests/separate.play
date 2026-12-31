@@ -1,0 +1,25 @@
+# Export of all, the chosen and the shown parts, together and one file each
+size 1280 800
+open tests/bracket.step
+add tests/bracket.step
+add tests/robot.step
+items 9
+mode assembly
+row 1
+chosen 1
+separately on
+export build/plays/all.step
+only on
+export build/plays/one.stl
+separately off
+export build/plays/chosen.step
+only off
+export build/plays/whole.step
+eye 0
+export build/plays/seen.step
+open build/plays/chosen.step
+items 1
+open build/plays/whole.step
+items 9
+open build/plays/seen.step
+items 2

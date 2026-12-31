@@ -1,0 +1,48 @@
+# Helper lines as an axis to revolve around, and planes and sketches in the tree
+size 1280 800
+press Top (XY)
+key r
+at 10 0 0
+at 20 10 0
+key esc
+key x
+key l
+at 0 0 0
+at 0 10 0
+key esc
+press Finish
+mode model
+rows 4
+run revolve
+at 15 5 0
+row 3
+key enter
+sound
+volume 9424.78
+run plane_offset
+press XY
+type 4
+key enter
+rows 5
+key esc
+eye 3
+move 700 700
+run split
+row 3
+key enter
+sound
+volume 9424.78
+key esc
+key home
+row 5
+feature Plane 1
+row 6
+feature Sketch 1
+key esc
+run sketch
+mode plane
+row 5
+mode sketch
+press Finish
+row 4
+rows 5

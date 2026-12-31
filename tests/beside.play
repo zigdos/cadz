@@ -1,0 +1,48 @@
+# A second part drawn on, and pulled up to, the first one
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+type 41.3
+key tab
+type 30.7
+key enter
+key e
+type 20
+key enter
+run new_part
+mode model
+run sketch
+mode plane
+at 20 15 20
+mode sketch
+at 0.2 0.2 20
+at 41.1 30.5 20
+key e
+type 10
+key enter
+volume 12679.1
+run new_part
+run sketch
+press Top (XY)
+mode sketch
+at 60 0 0
+at 70 10 0
+key e
+mode extrude
+press To face
+hover 20 15 30
+at 20 15 30
+key enter
+volume 3000
+key i
+at 60 5 30
+at 20 15 30
+key esc
+mode model
+# the first part
+double 460 330
+save build/plays/beside.cadz
+open build/plays/beside.cadz
+sound
+total 41037.3

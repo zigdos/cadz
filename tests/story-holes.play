@@ -1,0 +1,48 @@
+# Every kind of hole
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+type 20
+key enter
+at 20 15 20
+key h
+at 10 10 20
+put Diameter = 5
+says Through all
+put Depth = 10
+key enter
+volume 23793.818
+chip2 2
+press Flat bottom
+key enter
+volume 23803.650
+chip2 2
+press Through all
+press Counterbore
+put Head = 10
+put Head depth = 3
+key enter
+volume 23430.586
+chip2 2
+press Sink
+put Head = 10
+key enter
+volume 23541.851
+chip2 2
+press Plain
+at 30 20 20
+says Hole 2 of 2
+key enter
+volume 23214.602
+chip2 2
+at 30 20 20
+press Remove this hole
+key enter
+volume 23607.301
+chip2 2
+press M4
+key enter
+sound

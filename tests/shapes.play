@@ -1,0 +1,23 @@
+# A polygon, a gear and a centered rectangle extruded together
+size 1280 800
+press Top (XY)
+sketch polygon
+at 0 0 0
+at 10 0 0
+sketch gear
+at 40 0 0
+sketch centered
+at 0 30 0
+type 20
+key tab
+type 10
+key enter
+key esc
+key esc
+key e
+at 0 0 0
+at 32 0 0
+at 0 30 0
+type 4
+key enter
+sound

@@ -1,0 +1,70 @@
+# Threads: size, hand, length, end, fit, pitch
+size 1280 800
+key p
+type wall
+key tab
+type 1
+key enter
+press Top (XY)
+key c
+at 0 0 0
+type 12
+key enter
+key esc
+key esc
+key e
+type 25
+key enter
+volume 2827.433
+mark
+run thread
+at 4.2426 -4.2426 12
+says M12
+says 1.75
+key enter
+sound
+gained -640 -380
+chip2 2
+press Left-handed
+key enter
+sound
+gained -640 -380
+chip2 2
+press The whole length
+put Length = 10
+key enter
+sound
+gained -290 -140
+chip2 2
+press From the other end
+key enter
+sound
+gained -290 -140
+chip2 2
+press The whole length
+put Looser by = 0.4
+key enter
+sound
+gained -900 -640
+chip2 2
+put Pitch = 1
+says Not a standard size
+key esc
+chip2 2
+put Looser by = 5
+key enter
+key ctrl+z
+chip2 2
+put Pitch = wall
+key enter
+sound
+features 3
+key ctrl+z
+sound
+key ctrl+y
+sound
+save build/plays/thread.cadz
+open build/plays/thread.cadz
+sound
+features 3
+export build/plays/thread.stl

@@ -1,0 +1,25 @@
+# Edges chosen and a hole made in wireframe
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+type 20
+key enter
+run wire
+at 20 15 20
+chosen 1
+key esc
+at 40 0 10
+chosen 1
+run hole
+at 20 15 20
+type 5
+key enter
+sound
+press Settings
+key esc
+run wire
+at 5 5 20
+chosen 1

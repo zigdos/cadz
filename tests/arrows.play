@@ -1,0 +1,43 @@
+# The arrows go with the part when the view moves, and are in reach when it is close
+size 1280 800
+open tests/robot.step
+row 1
+arrows centered
+drag middle 250 0
+drag middle 200 0
+drag middle 600 0
+arrows centered
+drag middle -1050 0
+arrows centered
+zoom 30 20 5 60
+arrows aside
+drag middle 60 40
+drag right 80 30
+arrows aside
+key home
+arrows centered
+# Zoomed while an arrow is held
+key ctrl+n
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+type 20
+key enter
+run plane_offset
+press XY
+type 10
+key enter
+run split
+at 20 -2 10
+key enter
+key ctrl+1
+row 3
+zoom 20 15 15 10
+arrows centered
+hover 26 15 15
+drag left 80 0 zoom
+mode tool
+key enter
+corner 47 30 20

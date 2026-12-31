@@ -1,0 +1,13 @@
+# A DXF drawing becomes a sketch, then a solid
+size 1280 800
+press Top (XY)
+mode sketch
+drawing tests/plate.dxf
+shapes 5
+key esc
+key e
+at 30 20 0
+type 20
+key enter
+sound
+features 2

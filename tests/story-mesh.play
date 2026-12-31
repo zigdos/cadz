@@ -1,0 +1,50 @@
+# Triangle files (X, GLB, STL) with units become solids that can be changed
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 60 40 0
+key e
+type 12
+key enter
+at 20 20 12
+press Hole  (H)
+at 20 20 12
+key enter
+export build/plays/mesh.x
+export build/plays/mesh.glb
+export build/plays/mesh.stl
+start build/plays/mesh.x
+says What is its unit?
+says It will be 60.00 x 40.00 x 12.00 mm
+press inch
+says It will be 1524.00 x 1016.00 x 304.80 mm
+press mm
+press Open
+features 1
+at 50 10 12
+press Hole  (H)
+at 50 10 12
+key enter
+features 2
+at 60 20 6
+run push
+type 3
+key enter
+features 3
+sound
+save build/plays/mesh.cadz
+export build/plays/mesh.step
+start build/plays/mesh.cadz
+features 3
+start build/plays/mesh.step
+features 1
+start build/plays/mesh.glb
+says It will be 60.00 x 40.00 x 12.00 mm
+key enter
+features 1
+start build/plays/mesh.stl
+says It will be 60.00 x 40.00 x 12.00 mm
+key esc
+silent What is its unit?
+features 1

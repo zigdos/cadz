@@ -1,0 +1,40 @@
+# Parts and groups moved by keys and numbers
+size 1280 800
+open tests/robot.step
+row 2
+chosen 1
+key ctrl+1
+middle 65 5 5
+key right
+key up
+middle 66 5 6
+key shift+left
+key ctrl+down
+middle 56 5 5.9
+key ctrl+z
+key ctrl+z
+key ctrl+z
+key ctrl+z
+middle 65 5 5
+put Arrow keys = 7
+key esc
+put Arrow keys = 2.5
+key enter
+key ctrl+5
+row 2
+key up
+key left
+middle 62.5 7.5 5
+key m
+type 100
+middle 105 7.5 5
+key up
+middle 105 10 5
+type 90
+middle 95 10 5
+put Turn Z = 90
+middle 95 10 5
+put Arrow keys = 1
+key enter
+row 0
+chosen 3

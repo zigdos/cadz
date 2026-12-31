@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assemblies - CADZ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="index.html">Start</a> <a href="parts.html">Parts</a> <a href="sketches.html">Sketches</a> <a href="assemblies.html" class="here">Assemblies</a> <a href="files.html">Files</a> <a href="keys.html">Mouse and keys</a> <a href="licenses.html">Licenses</a></nav>
+<h1>Assemblies</h1>
+<p>One <code>.cadz</code> file holds all parts and where they are. Click a part to place it, double-click it to change its shape, <kbd>Esc</kbd> to come back.</p>
+<img src="images/assembly.png" width="640" height="400" alt="Two gears on a base, one of them chosen, with arrows and rings to move it">
+<table>
+<tr><td>Arrows, rings, numbers</td><td>move and turn the chosen parts, one or several; also the arrow keys, <kbd>[</kbd> and <kbd>]</kbd></td></tr>
+<tr><td>Snap <kbd>J</kbd></td><td>puts two faces or holes together</td></tr>
+<tr><td>Joint <kbd>K</kbd></td><td>a rotor that turns, a slider, or fixed, with limits. Click a round hole, shaft, or circular edge on each part, rounded ones too. What is joined moves along</td></tr>
+<tr><td>Fix parts together</td><td>the chosen parts keep their places to each other</td></tr>
+<tr><td>Linked copy <kbd>Ctrl+D</kbd></td><td>shape and material change with the original</td></tr>
+<tr><td>Own copy <kbd>Ctrl+Shift+D</kbd></td><td>changes on its own. <b>Make independent</b> does the same to a linked copy</td></tr>
+<tr><td>Material</td><td>sets the color and gives the mass</td></tr>
+<tr><td>Group</td><td>keeps parts together in the list</td></tr>
+<tr><td>Bodies to parts</td><td>makes a part of each body</td></tr>
+<tr><td>Find overlaps</td><td>in the <b>Inspect</b> menu: which parts are in each other's way, and by how much</td></tr>
+</table>
+<h2>The list</h2>
+<p>The top line is the whole project; click it again to rename it and its file. Its <b>+</b> (<kbd>Ctrl+I</kbd>) adds a file as a new part, which you move and turn on its own. Below are groups, parts, and inside a part its sketches, bodies, and construction. The eye hides and shows.</p>
+<p>A square before the name is a part you can edit, in the color of its material. A triangle is a mesh that stayed loose triangles: only for reference, to place and to work beside.</p>
+<p>Drag a row onto a group to put it in, onto a part to put both in a new group, or onto empty space to take it out. Right-click has <b>Move out of its group</b>.</p>
+<h2>The other parts</h2>
+<p>While you change one part, the others stay in view, faded or as wireframe: choose in Settings. Sketches snap to them, and Extrude can stop at their faces.</p>
+</body>
+</html>

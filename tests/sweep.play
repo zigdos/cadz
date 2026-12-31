@@ -1,0 +1,30 @@
+# A circle swept along a line and an arc
+size 1280 800
+press Top (XY)
+key c
+at 0 0 0
+at 5 0 0
+key esc
+key esc
+mode model
+key s
+press Right (YZ)
+key l
+at 0 0 0
+at 0 0 40
+key a
+at 0 0 40
+at 0 20 60
+at 0 6 54
+key esc
+key esc
+mode model
+key 1
+key home
+key f
+at 0 0 0
+run sweep
+at 0 0 20
+key enter
+sound
+mode model

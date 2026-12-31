@@ -1,0 +1,27 @@
+# A chamfer turned into a fillet, measuring, deleting a body
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+type 20
+key enter
+at 40 0 10
+says 20
+press Chamfer
+put Width = 3
+key enter
+sound
+volume 23910
+chip2 2
+press Round
+key enter
+volume 23961.372
+key i
+at 0 0 10
+says 20
+key esc
+run remove
+at 20 15 20
+key enter

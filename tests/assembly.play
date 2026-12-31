@@ -1,0 +1,37 @@
+# Copies, material, section and measuring, and every export of an assembly
+size 1280 800
+open tests/bracket.step
+items 1
+mode model
+add tests/bracket.step
+items 2
+parts 2
+mode assembly
+chosen 1
+run link
+items 3
+parts 2
+key ctrl+shift+d
+items 4
+parts 3
+run material
+press Steel
+key esc
+run section
+key esc
+run measure
+key esc
+key ctrl+z
+save build/plays/as.cadz
+export build/plays/as.step
+export build/plays/as.stl
+export build/plays/as.svg
+export build/plays/as.dxf
+key delete
+open build/plays/as.cadz
+parts 3
+items 4
+sound
+open build/plays/as.step
+items 4
+sound

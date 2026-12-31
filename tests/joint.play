@@ -1,0 +1,45 @@
+# A turning joint: angle, drag, undo, save, copy, fix
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+type 20
+key enter
+run link
+key k
+mode snap
+at 66 10 20
+hover 20 15 20
+at 20 15 20
+type 90
+key enter
+joints 1
+chosen 1
+total 48000
+corner 40 35 40
+bend 90
+move 444 219
+drag left 40 -8
+key ctrl+z
+bend 90
+key ctrl+z
+joints 0
+corner 86 30 20
+key ctrl+y
+joints 1
+corner 40 35 40
+save build/plays/joint.cadz
+open build/plays/joint.cadz
+joints 1
+row 1
+key ctrl+d
+items 3
+joints 1
+key ctrl+z
+row 0
+row 1
+row 0 add
+run fix
+joints 1

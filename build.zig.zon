@@ -1,0 +1,8 @@
+.{
+    .name = .cadz,
+    .version = "1.0.0",
+    .fingerprint = 0xf0831067daa7c403,
+    .minimum_zig_version = "0.14.0",
+    .dependencies = .{},
+    .paths = .{ "build.zig", "build.zig.zon", "src", "icon", "occt.sh", "install-linux.sh", "install-zdos.sh", "README.md", "LICENSE.txt", "docs", "tests" },
+}

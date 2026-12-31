@@ -1,0 +1,13 @@
+# The view turned by the axes in the corner and by dragging
+size 1280 800
+open tests/bracket.step
+press X
+at 16 8 14
+chosen 1
+key esc
+press Z
+at 0 -18 6
+chosen 1
+key esc
+move 900 500
+drag right 200 90

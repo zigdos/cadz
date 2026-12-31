@@ -1,0 +1,47 @@
+# Holes in rows, a mirrored body, a copied body
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+mode extrude
+type 20
+key enter
+volume 24000
+at 20 15 20
+key h
+at 6 6 20
+key enter
+sound
+chip 2
+run row
+type 3
+key tab
+type 12
+key enter
+sound
+key ctrl+z
+key ctrl+z
+volume 24000
+at 40 15 10
+run mirror
+at 40 15 10
+key enter
+sound
+volume 48000
+key ctrl+z
+at 40 15 10
+run copy
+type 60
+key enter
+mode tool
+key enter
+sound
+volume 48000
+run combine
+at 40 15 10
+at 100 15 10
+key enter
+sound
+volume 48000

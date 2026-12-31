@@ -1,0 +1,20 @@
+# A rectangle turned into a ring
+size 1280 800
+press Front (XZ)
+mode sketch
+key r
+at 10 0 0
+at 20 0 6
+key esc
+key esc
+mode model
+run revolve
+at 15 0 2
+key enter
+sound
+volume 5654.867
+features 2
+run plane_offset
+press XY
+type 30
+key enter

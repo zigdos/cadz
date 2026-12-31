@@ -1,0 +1,37 @@
+# Centered rectangles keep their middle, and "Attach to points" ties shapes together
+size 1280 800
+press Top (XY)
+sketch centered
+at 0 0 0
+at 20 10 0
+key esc
+shapes 1
+ties 1
+free 2
+at 0 10 0
+sketch trim
+at 5 10 0
+shapes 3
+free 3
+ties 6
+sketch centered
+press Attach to points
+at 0 0 0
+at 30 20 0
+ties 6
+sketch circle
+at 0 0 0
+at 45 0 0
+ties 6
+sketch line
+at 50 30 0
+at 70 30 0
+at 70 50 0
+ties 7
+press Attach to points
+key esc
+key esc
+sketch circle
+at 0 0 0
+at 60 0 0
+ties 8

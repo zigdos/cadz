@@ -1,0 +1,12 @@
+# A gear, its teeth and module
+size 1088 780
+press Top (XY)
+sketch gear
+at 0 0 0
+key esc
+at 0 10 0
+put Teeth = 56
+says Bore
+put Module = 2
+key esc
+shapes 1

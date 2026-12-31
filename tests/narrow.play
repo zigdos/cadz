@@ -1,0 +1,7 @@
+# A small window: the view buttons go into two rows
+size 560 500
+open tests/bracket.step
+key ctrl+1
+at 0 6 14
+chosen 1
+says Hole  (H)

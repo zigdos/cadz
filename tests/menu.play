@@ -1,0 +1,34 @@
+# Menus of the right button, box choice, recent files
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+type 20
+key enter
+hover 20 15 20
+ask
+key esc
+key b
+move 300 100
+drag left 700 600
+chosen 6
+key esc
+key esc
+save build/plays/menu.cadz
+recent 1
+ask
+key esc
+press File
+key esc
+add tests/robot.step
+move 900 600
+ask
+key esc
+key b
+move 330 90
+drag left 10 10
+chosen 0
+row 1
+ask

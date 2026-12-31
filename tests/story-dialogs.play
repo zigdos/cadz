@@ -1,0 +1,41 @@
+# Saving over a file, a new file with unsaved work, export
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+type 20
+key enter
+save build/plays/story.cadz
+unsaved 0
+press File
+press Save as
+key back
+type build/plays/story.cadz
+key enter
+says This file exists
+says Replace
+key enter
+unsaved 0
+at 20 15 20
+press Hole  (H)
+at 10 10 20
+key enter
+unsaved 1
+press File
+press New
+says Don't save
+press Save
+unsaved 0
+features 0
+open build/plays/story.cadz
+features 3
+sound
+press File
+press Export
+press STL
+says Detail
+key back
+type build/plays/story.stl
+key esc

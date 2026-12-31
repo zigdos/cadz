@@ -1,0 +1,62 @@
+# Every way to extrude: both directions, new body, join, cut, common, all, to a face
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+put Distance = 10
+press Both directions
+key enter
+sound
+volume 24000
+chip2 1
+press Both directions
+press Other way
+key enter
+volume 12000
+chip2 1
+put Distance = 20
+key enter
+volume 24000
+at 20 15 20
+press Sketch here  (S)
+key c
+at 20 15 20
+type 10
+key enter
+key esc
+key e
+put Distance = 8
+press New
+key enter
+bodies 2
+volume 24628.319
+chip2 3
+press Join
+key enter
+bodies 1
+volume 24628.319
+chip2 3
+press Cut
+put Distance = -8
+key enter
+volume 23371.681
+chip2 3
+press Common
+put Distance = -8
+key enter
+volume 628.3185
+chip2 3
+press Cut
+press All
+key enter
+volume 22429.204
+chip2 3
+press To face
+says Click the face to stop at
+# beside the part
+click 700 690
+mode extrude
+key esc
+volume 22429.204

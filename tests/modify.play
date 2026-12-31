@@ -1,0 +1,50 @@
+# Fillet, chamfer, shell, push and tilt on one block
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+mode extrude
+type 20
+key enter
+volume 24000
+at 40 0 10
+chosen 1
+run fillet
+mode tool
+type 5
+key enter
+mode model
+sound
+volume 23892.699
+key ctrl+z
+volume 24000
+at 20 15 20
+run chamfer
+type 2
+key enter
+sound
+key ctrl+z
+at 20 15 20
+run shell
+type 2
+key enter
+sound
+volume 7152
+key ctrl+z
+at 40 15 10
+run push
+type 10
+key enter
+volume 30000
+key ctrl+z
+at 40 15 10
+run tilt
+press Tilt from
+at 20 15 20
+type 10
+key enter
+sound
+volume 25057.96
+features 3

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sketches - CADZ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="index.html">Start</a> <a href="parts.html">Parts</a> <a href="sketches.html" class="here">Sketches</a> <a href="assemblies.html">Assemblies</a> <a href="files.html">Files</a> <a href="keys.html">Mouse and keys</a> <a href="licenses.html">Licenses</a></nav>
+<h1>Sketches</h1>
+<p>Click a flat face or a plane and press <kbd>S</kbd>. Closed outlines become areas to extrude.</p>
+<img src="images/sketch.png" width="640" height="400" alt="A sketch of a plate with a round corner and a hole, with its sizes and constraints">
+<table>
+<tr><td><kbd>L</kbd> <kbd>R</kbd> <kbd>C</kbd> <kbd>A</kbd> <kbd>O</kbd></td><td>line, rectangle, circle, arc, slot</td></tr>
+<tr><td>Attach to points</td><td>a box on the right while you draw. What you start on the origin or on another point stays there, and a rectangle drawn from its center stays centered. Off: nothing is held, except the ends of lines and arcs that meet</td></tr>
+<tr><td>Snap to tangent</td><td>a box on the right while you draw lines and arcs. An arc that starts or ends on a line or another arc runs smoothly into it, and so does a line from the end of an arc. Hold <kbd>Shift</kbd> to place one freely</td></tr>
+<tr><td>Rectangle from the center</td><td>in the <b>Draw</b> menu, as are the next two. Click the center, then a corner</td></tr>
+<tr><td>Polygon</td><td>3 sides or more, such as a hexagon for a nut. Click the center, then a corner</td></tr>
+<tr><td>Gear</td><td>type the teeth, the module, and the bore. Two gears with the same module fit together: make them tangent and they get the right distance</td></tr>
+<tr><td>Add a DXF drawing</td><td>puts its lines, arcs, and curves into the sketch</td></tr>
+<tr><td><kbd>V</kbd></td><td>select and drag</td></tr>
+<tr><td><kbd>T</kbd> <kbd>B</kbd> <kbd>P</kbd> <kbd>M</kbd></td><td>trim, round a corner, offset, mirror</td></tr>
+<tr><td><kbd>D</kbd></td><td>dimension. Click its number to change it</td></tr>
+<tr><td><kbd>X</kbd></td><td>construction line: a guide that makes no shape</td></tr>
+<tr><td><kbd>E</kbd></td><td>finish and extrude</td></tr>
+</table>
+<h2>Exact sizes</h2>
+<p>Type while you draw, and <kbd>Tab</kbd> to the next field. <code>10/3</code>, <code>1 in</code>, and named sizes work in every field.</p>
+<h2>Constraints</h2>
+<p>Choose lines or points, then the <b>Constrain</b> menu: horizontal, equal, tangent, and so on. The panel shows how much is still free to move; drag a shape to see it. Click a shape for its sizes and its constraints; the trash can removes one. A constraint that contradicts the others is refused.</p>
+<h2>On a part</h2>
+<p><b>Close areas with part edges</b> uses the outline of the face too, so a single line across it makes an area.</p>
+</body>
+</html>

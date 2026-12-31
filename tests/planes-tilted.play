@@ -1,0 +1,41 @@
+# Planes at an angle, midway, tilted and moved
+size 1280 800
+press Top (XY)
+key r
+at 0 0 0
+at 40 30 0
+key e
+type 20
+key enter
+volume 24000
+run plane_angle
+press XY
+at 20 0 0
+type 30
+key enter
+sound
+features 3
+run plane_middle
+at 20 0 10
+key 6
+at 20 30 10
+key enter
+sound
+features 4
+key home
+run plane_offset
+at 20 15 20
+put Distance = 10
+put Then tilt by = 30
+at 20 0 20
+key enter
+sound
+features 5
+run plane_angle
+at 20 15 20
+at 20 0 20
+put Angle = 30
+put Then offset by = -10
+key enter
+sound
+features 6

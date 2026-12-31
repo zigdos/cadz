@@ -1,0 +1,30 @@
+# An open triangle file: units, what works with it and what does not
+size 1280 800
+start tests/open.obj
+says It will be 20.00 x 20.00 x 20.00 mm
+press cm
+key enter
+says It stays loose triangles: it is not closed (4 open edges)
+features 1
+key h
+says This part is only loose triangles
+key e
+says This part is only loose triangles
+key ctrl+e
+press OBJ
+says Units
+press STEP
+silent Units
+key esc
+export build/plays/loose.obj
+save build/plays/loose.cadz
+start build/plays/loose.cadz
+says It stays loose triangles
+start tests/open.obj
+press mm
+key enter
+# the name on top of the tree
+click 100 88
+mode assembly
+row 0
+says for reference
